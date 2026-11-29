@@ -470,3 +470,5 @@ payload:
   - DOMAIN-SUFFIX,zhuanniandy.com
   # 都市时报
   - DOMAIN-SUFFIX,dushishibao.com
+  # 助力蛙
+  - DOMAIN-SUFFIX,zhuliwa.com
