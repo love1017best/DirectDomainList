@@ -472,3 +472,6 @@ payload:
   - DOMAIN-SUFFIX,dushishibao.com
   # 助力蛙
   - DOMAIN-SUFFIX,zhuliwa.com
+  # Duo Wallpaper App
+  - DOMAIN-SUFFIX,adapty.io
+  - DOMAIN-SUFFIX,olaasoft.com
