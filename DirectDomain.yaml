@@ -478,3 +478,5 @@ payload:
   # 中会国际会议
   - DOMAIN-SUFFIX,aconference.net
   - DOMAIN-SUFFIX,zmeeting.com
+  # FiloMail
+  - DOMAIN-SUFFIX,filomail.com
