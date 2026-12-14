@@ -480,3 +480,6 @@ payload:
   - DOMAIN-SUFFIX,zmeeting.com
   # FiloMail
   - DOMAIN-SUFFIX,filomail.com
+  # 兴福村镇银行
+  - DOMAIN-SUFFIX,csrcbank.com
+  - DOMAIN-SUFFIX,csebank.com
