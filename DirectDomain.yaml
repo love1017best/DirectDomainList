@@ -495,3 +495,5 @@ payload:
   - DOMAIN-SUFFIX,retailo2o.com
   # 号码百事通
   - DOMAIN-SUFFIX,118114.net
+  # 鹿岛会员店
+  - DOMAIN-SUFFIX,swjld.com
