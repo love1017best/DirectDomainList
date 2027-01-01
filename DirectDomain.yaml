@@ -493,3 +493,5 @@ payload:
   - DOMAIN-SUFFIX,xincheng.com
   # 7market
   - DOMAIN-SUFFIX,retailo2o.com
+  # 号码百事通
+  - DOMAIN-SUFFIX,118114.net
