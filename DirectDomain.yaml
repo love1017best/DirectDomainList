@@ -491,3 +491,5 @@ payload:
   - DOMAIN-SUFFIX,fzxhmy.com
   # 吾悦广场
   - DOMAIN-SUFFIX,xincheng.com
+  # 7market
+  - DOMAIN-SUFFIX,retailo2o.com
